@@ -1,4 +1,5 @@
-# Usage
+# Section
+## Usage
 The `Section` component is located in `src\Components\Section.jsx` and takes in the following props, all of which are optional:
 - `darkTheme`
   - boolean of whether you want a dark background or not
@@ -22,8 +23,8 @@ The `Section` component is located in `src\Components\Section.jsx` and takes in 
   - boolean for button link to open in same tab or not
 - `verticalPadding`
   - number for top and bottom padding of section
-# Examples
-## Code
+## Examples
+### Code
 ```js
 import codingImage from "coding.svg";
 const whoAmIData = {
@@ -36,7 +37,7 @@ const whoAmIData = {
     alt: "Me at my desk writing some code.",
 };
 ```
-## Desktop
+### Desktop
 ![image](https://user-images.githubusercontent.com/76416063/169423228-a63aea34-e97d-4698-97b1-b4be529c5d1b.png)
-## Mobile
+### Mobile
 ![image](https://user-images.githubusercontent.com/76416063/169423377-d4f9e5d0-0dba-493a-952b-60be30eb8b31.png)
