@@ -36,6 +36,8 @@ const whoAmIData = {
     image: codingImage,
     alt: "Me at my desk writing some code.",
 };
+
+return <Section {...whoAmIData} />;
 ```
 ### Desktop
 ![image](https://user-images.githubusercontent.com/76416063/169423228-a63aea34-e97d-4698-97b1-b4be529c5d1b.png)
